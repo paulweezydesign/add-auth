@@ -367,15 +367,10 @@ const logs = await AuditLogModel.findByUser(userId, { limit: 50 });
 
 ## Database Setup
 
-The library uses PostgreSQL. Run migrations to set up the database schema:
+The library uses PostgreSQL. Configure the database connection and run the packaged migrations from your application root:
 
-```typescript
-import { db } from '@paulweezydesign/add-auth';
-
-// Run migrations
-// See src/database/migrate.ts for migration details
-
-// Or manually create tables using the provided SQL schema
+```bash
+node node_modules/@paulweezydesign/add-auth/dist/database/migrate.js migrate
 ```
 
 ## Configuration Options
@@ -489,7 +484,7 @@ For issues and questions, please open an issue on [GitHub](https://github.com/pa
 
 ## 🚀 Quick Start
 
-### Running the Main Application
+### Running the example server from a repository checkout
 
 ```bash
 # Install dependencies
@@ -500,7 +495,7 @@ cp .env.example .env
 # Edit .env with your configuration
 
 # Run database migrations
-npm run migrate
+npm run migrate -- migrate
 
 # Start development server
 npm run dev
