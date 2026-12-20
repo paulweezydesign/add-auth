@@ -1,5 +1,6 @@
-# Source files (keep src for reference but build is in dist)
-# Uncomment to exclude source: src/
+# Only compiled output and package documentation are intended for consumers.
+src/
+**/__tests__/
 
 # Tests
 test/
